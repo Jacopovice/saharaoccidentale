@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader> <fileDesc> <titleStmt>
+         <title>Poema de Año Nuevo</title> </titleStmt>
+         <publicationStmt>
+         <p>Progetto Digital Humanities</p>
+         </publicationStmt>
+         <sourceDesc> <p>Testo poetico in lingua spagnola.</p> </sourceDesc>
+         </fileDesc> 
+     </teiHeader>
+     <text>
+      <body>
+         <lg type="stanza">
+         	<l>¡Ya se acerca el
+               <rs type="time">AÑO NUEVO</rs>,
+               y ya el viejo se despide!</l>
+
+            <l>El clamor del
+               <rs type="wind">siroco</rs>
+               se calma; la cortina de polvo se aleja.</l>
+               <l>El silencio callaba en espera...</l>
+               <l>¡Ya se acerca el
+             <rs type="time">año nuevo</rs> en
+               <rs type="atmosphere">noche estrellada y fría</rs>!</l>
+               <l>Ondulaban las
+               <rs type="flora">palmeras</rs>.
+               Amanecía.</l>
+               <l>Llovían oro las
+               <rs type="landscape">dunas</rs>.</l>
+               <l>No hay nieve en la arena fina;</l>
+               <l>¡sólo un rutilar de
+               <rs type="astral">estrellas</rs>!</l>
+         </lg>
+  </body>
+</text>
+</TEI>

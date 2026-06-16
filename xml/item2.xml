@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<journal xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier>item2</dc:identifier>
+    <dc:title>Mappa del muro</dc:title>
+    <dc:type>immagine</dc:type>
+    <dc:subject>conflitto</dc:subject>
+     <dc:date>2023</dc:date>
+    <dc:description>Mappa generale della barriera difensiva (muro di sicurezza) costruito dallo stato marocchino</dc:description>
+    <dc:source>GIS</dc:source>
+    <dc:format>img2.jpg</dc:format>
+</journal>

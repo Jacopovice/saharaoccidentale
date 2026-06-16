@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<journal xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier>item3</dc:identifier>
+    <dc:title>Marcia verde</dc:title>
+    <dc:type>video</dc:type>
+    <dc:subject>Marcia Verde</dc:subject>
+    <dc:date>1975</dc:date>
+    <dc:description>Documentazione video sull'evento storico dell'occupazione civile scortata dall'esercito</dc:description>
+    <dc:source>Archivio Storico</dc:source>
+    <dc:format>mp4</dc:format>
+
+    <persName ref="https://www.wikidata.org/wiki/Q69103">Hassan II</persName>
+    <placeName ref="https://www.wikidata.org/wiki/Q6250">Sahara Occidentale</placeName>
+    <name type="subject" ref="https://www.wikidata.org/wiki/Q870684">Marcia verde</name>
+</journal>

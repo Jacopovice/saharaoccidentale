@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<journal xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier>item1</dc:identifier>
+    <dc:title>Carta del Sahara occidentale</dc:title>
+    <dc:type>immagine</dc:type>
+    <dc:subject>territorio</dc:subject>
+    <dc:coverage>Sahara Occidentale</dc:coverage>
+    <dc:date>2024</dc:date>
+    <dc:description>Mappa generale del territorio del Sahara Occidentale</dc:description>
+    <dc:source>Atlante</dc:source>
+    <dc:format>img1.jpg</dc:format>
+</journal>
